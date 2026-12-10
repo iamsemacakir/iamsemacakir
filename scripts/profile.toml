@@ -9,7 +9,7 @@ name = "Sema Çakır"
 tagline = "Full-stack developer with a soft spot for clean flows and useful details."
 note = ["Thoughtful code", "for real people."]
 now_command = "cat now.txt"
-now = "building AutoFlow in .NET 10 & React"
+now = "Java Backend Intern at Atomity"
 
 # Buttons under the header. Icons: globe, briefcase, envelope, camera.
 [[links]]
@@ -51,11 +51,11 @@ what = "Teaching math and programming at EduQuest"
 
 [[journey]]
 when = "Dec 2026"
-what = "Java Backend Intern at Atomity"
+what = "Finished AutoFlow"
 
 [[journey]]
 when = "now"
-what = "Building AutoFlow"
+what = "Java Backend Intern at Atomity"
 
 # Project cards. Pictures: schedule, service-map, flashcard, route.
 [[projects]]

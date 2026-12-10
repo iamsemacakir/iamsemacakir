@@ -24,7 +24,7 @@ I'm Sema, a software engineer and Master's student at the University of Ruse "An
 I care about code that other people can understand. Teaching math and programming keeps me close to the basics, and building projects keeps me curious about how small choices make a product feel easier, faster and kinder to use.
 
 - ☕ Java Backend Intern at Atomity, working on backend services with Java and Spring Boot
-- 🔧 Building [AutoFlow](https://github.com/iamsemacakir/AutoFlow), a management system for independent car workshops
+- 🔧 Built [AutoFlow](https://github.com/iamsemacakir/AutoFlow), a management system for independent car workshops
 - 👩‍🏫 Teaching programming and math to students from 1st to 12th grade at EduQuest
 - 📍 Ruse, Bulgaria and Hamburg, Germany
 - 💬 Bulgarian and Turkish (native), English (B2/C1), German (A1/A2)
@@ -33,7 +33,7 @@ I care about code that other people can understand. Teaching math and programmin
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <img src="assets/journey-light.svg" width="100%" alt="My journey. 2016: software and hardware sciences at Hristo Botev Secondary School. 2021: Bachelor's in Software Engineering, University of Ruse. 2025: Master's in Software Engineering, University of Ruse. 2026: teaching math and programming at EduQuest. December 2026: Java Backend Intern at Atomity. Now: building AutoFlow.">
+  <img src="assets/journey-light.svg" width="100%" alt="My journey. 2016: software and hardware sciences at Hristo Botev Secondary School. 2021: Bachelor's in Software Engineering, University of Ruse. 2025: Master's in Software Engineering, University of Ruse. 2026: teaching math and programming at EduQuest. December 2026: finished AutoFlow. Now: Java Backend Intern at Atomity.">
 </picture>
 
 ### Things I've built
