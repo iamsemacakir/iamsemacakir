@@ -33,7 +33,7 @@ I care about code that other people can understand. Teaching math and programmin
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <img src="assets/journey-light.svg" width="100%" alt="My journey. 2016: software and hardware sciences at Hristo Botev Secondary School. 2021: Bachelor's in Software Engineering, University of Ruse. 2025: Master's in Software Engineering, University of Ruse. 2026: teaching math and programming at EduQuest. December 2026: finished AutoFlow. Now: Java Backend Intern at Atomity.">
+  <img src="assets/journey-light.svg" width="100%" alt="My journey. 2016: software and hardware sciences at Hristo Botev Secondary School. 2021: Bachelor's in Software Engineering, University of Ruse. 2025: Master's in Software Engineering, University of Ruse. 2026: teaching math and programming at EduQuest. Now: Java Backend Intern at Atomity.">
 </picture>
 
 ### Things I've built
