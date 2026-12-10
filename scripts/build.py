@@ -595,8 +595,13 @@ def journey(cfg: dict, theme: str) -> str:
     so whoever scrolls down to it sees the pencil at work."""
     t = THEMES[theme]
     items = cfg["journey"]
-    c = Canvas(1000, 250, "My journey. " + " ".join(f'{i["when"]}: {i["what"]}.' for i in items))
-    page(c, t, 8, 8, 984, 234)
+    sans = Font.get("sans")
+    # The more milestones, the narrower each label, so neighbours never touch. A fourth line makes the page taller.
+    label_width = min(172, 764 / (len(items) - 1) - 12)
+    labels = [balanced(sans, i["what"], 13.5, label_width)[:4] for i in items]
+    height = 250 if max(map(len, labels)) < 4 else 268
+    c = Canvas(1000, height, "My journey. " + " ".join(f'{i["when"]}: {i["what"]}.' for i in items))
+    page(c, t, 8, 8, 984, height - 16)
     xs = [118 + 764 * k / (len(items) - 1) for k in range(len(items))]
     ys = [126 + (-11 if k % 2 == 0 else 11) for k in range(len(items))]
     d, segments = smooth_path([(52, 134)] + list(zip(xs, ys)) + [(912, 118)])
@@ -631,7 +636,6 @@ def journey(cfg: dict, theme: str) -> str:
         ".pulse{transform-box:fill-box;transform-origin:50% 50%;opacity:0;animation:pulse 2.4s ease-out infinite}")
     c.add(f'<path class="trail" pathLength="1" d="{d}" fill="none" stroke="{t["ink"]}" stroke-width="2.4" '
           f'stroke-linecap="round"/>')
-    sans = Font.get("sans")
     for k, item in enumerate(items):
         x, y = xs[k], ys[k]
         reached = start + duration * ends[k] / lengths[-1]
@@ -647,7 +651,7 @@ def journey(cfg: dict, theme: str) -> str:
               f'fill="{HIGHLIGHTERS[k % len(HIGHLIGHTERS)]}" stroke="{t["ink"]}" stroke-width="2"/>',
               c.text("hand", item["when"], x, 86, 34, t["ink"], anchor="middle", cls="rise",
                      style=f"animation-delay:{secs(reached)}"))
-        for j, line in enumerate(balanced(sans, item["what"], 13.5, 172)[:3]):
+        for j, line in enumerate(labels[k]):
             c.add(c.text("sans", line, x, 176 + 18 * j, 13.5, t["text"], anchor="middle", cls="rise",
                          style=f"animation-delay:{secs(reached + .1)}"))
     c.add(f'<g class="pencil">{pencil(t)}</g>')

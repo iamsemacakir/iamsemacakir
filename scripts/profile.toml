@@ -50,6 +50,10 @@ when = "2026"
 what = "Teaching math and programming at EduQuest"
 
 [[journey]]
+when = "Dec 2026"
+what = "Java Backend Intern at Atomity"
+
+[[journey]]
 when = "now"
 what = "Building AutoFlow"
 
